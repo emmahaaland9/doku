@@ -31,7 +31,7 @@
   /* hover button */
   .menu-toggle{
     display: none;
-    background: none;
+    background: none; 
     border: none;
     cursor: pointer;
     font-size: 1.5rem;
@@ -68,8 +68,7 @@
  }
 .simple-section {
   background-color:blue;
-  text-align:
-  center;
+  text-align: center;
   padding: 50px 20px; 
 }
 .container{
@@ -85,7 +84,7 @@
 .simple-scetion p {
   color: white;
   font-size: 1.2rem;
-  margin-button: 20px;
+  margin-bottom: 20px;
   
 }
 .button{
@@ -98,4 +97,68 @@
 }
 .button:hover{
   background-color: green;
+}
+.simple-section{
+  display: flex;
+  justify-content: center;
+  align-items: top;
+  border: 1px solid #ccc;
+  margin: 20px;
+}
+.services{
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  display: grid;
+  padding: 20px;
+  gap: 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f4f4;
+}
+.services > div {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex: 1;
+  border: 1px solid #ccc;
+  background-color: green;
+}
+.services > h3
+.services > p{
+  grid-column: 1/-1;
+  text-align: center;
+}
+.form-section {
+  background-color: #f4f4f4;
+  padding: 2rem 5%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.form-section form,
+.form-image {
+  /* Take 50% width minus gap on wide screens,
+  stacks at 100% below 300px */
+  flex: 1 1 300px;
+}
+.form-section input,
+.form-section text area,
+.form-section button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+}
+/* 3. footer section (wraps cleanly on similar screens*/
+footer{
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
 }
